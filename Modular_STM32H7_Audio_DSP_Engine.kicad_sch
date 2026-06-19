@@ -1,0 +1,365 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cab352d3-e357-4e50-9ca5-6faa290fc4d0")
+	(paper "A3")
+	(title_block
+		(title "Main Sheet")
+		(date "2026-06-17")
+		(rev "0")
+		(comment 1 "Hardware & Firmware Engineer")
+		(comment 2 "Ayob II Tuanadatu")
+	)
+	(lib_symbols)
+	(text_box "Project Description:\n\nThis project is a high-performance, 6-layer mixed-signal DSP development \nplatform designed for real-time audio applications like guitar \neffects pedals. It features a powerful STM32H723 MCU, a high-fidelity \nCirrus Logic CS4270 codec, and extensive connectivity, including USB-C \nwith high-speed PHY."
+		(exclude_from_sim no)
+		(at 41.91 220.98 0)
+		(size 48.26 26.67)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "8e3d1882-2c31-49bf-918c-7ca7911eca58")
+	)
+	(sheet
+		(at 55.88 128.27)
+		(size 67.31 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 2 233 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3f3477d1-301d-4611-a725-6cd8116fe529")
+		(property "Sheetname" "Audio Codec"
+			(at 55.88 127.5584 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 219 23 255 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio_codec.kicad_sch"
+			(at 55.88 187.2746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 55.88 38.1)
+		(size 67.31 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 244 12 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "55683627-92cc-4dc3-ae74-32badd8b36c8")
+		(property "Sheetname" "Power Management"
+			(at 55.88 37.3884 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 255 249 31 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_management.kicad_sch"
+			(at 55.88 95.8346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 25.4)
+		(size 63.5 52.07)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 96 49 255 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "69de5fe0-c883-411f-863f-6dc850bdba34")
+		(property "Sheetname" "USB-HS"
+			(at 190.5 23.3234 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 96 14 255 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_hs.kicad_sch"
+			(at 190.5 78.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 313.69 36.83)
+		(size 59.69 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 36 246 255 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7c0a92b0-d0e6-4889-b7bd-4f02789e4ca6")
+		(property "Sheetname" "Memory System"
+			(at 313.69 36.1184 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 42 254 255 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "memory_system.kicad_sch"
+			(at 313.69 88.2146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 185.42 110.49)
+		(size 72.39 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 19 16 255 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c7633fa0-630f-4821-a40b-fab4c8d92840")
+		(property "Sheetname" "MCU_STM32H7"
+			(at 185.42 109.7784 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 44 126 255 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_stm32h7.kicad_sch"
+			(at 185.42 170.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 314.96 135.89)
+		(size 67.31 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 91 4 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "dc3ee2f8-96b2-4179-b548-6be22b873f22")
+		(property "Sheetname" "Analog Frontend"
+			(at 314.96 135.1784 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 255 109 66 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_frontend.kicad_sch"
+			(at 314.96 198.7046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 191.77 200.66)
+		(size 67.31 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 4 255 28 1)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e4fca5e2-2f24-4c35-afa9-366c46ffba1f")
+		(property "Sheetname" "Connectivity Peripherals"
+			(at 191.77 199.9484 0)
+			(effects
+				(font
+					(size 4 4)
+					(thickness 0.8)
+					(bold yes)
+					(color 73 255 66 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectivity_peripherals.kicad_sch"
+			(at 191.77 254.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular_STM32H7_Audio_DSP_Engine"
+				(path "/cab352d3-e357-4e50-9ca5-6faa290fc4d0"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
