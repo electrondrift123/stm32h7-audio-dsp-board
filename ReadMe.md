@@ -24,10 +24,10 @@ This project is a 6-layer mixed-signal DSP development platform designed for rea
 ## 3d Render 
 
 ### Top View
-![3d_top_view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_top.jpg)
+![3d_top_view](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/3d_top.jpg)
 
 ### Bottom View
-![3d_bottom_view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_back.jpg)
+![3d_bottom_view](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/3d_back.jpg)
 
 
 ## Schematics
@@ -35,7 +35,7 @@ This project is a 6-layer mixed-signal DSP development platform designed for rea
 
 Voltage Rails: 1.8V, 3.3V, 5V
 
-![Power_Distribution_Schematic](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_power.jpg)
+![Power_Distribution_Schematic](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_power.jpg)
 
 ### MCU: STM32H7
 
@@ -43,31 +43,31 @@ Voltage Rails: 1.8V, 3.3V, 5V
 
 ### Audio Codec
 
-![Audio_Codec_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_audio_codec.jpg)
+![Audio_Codec_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_audio_codec.jpg)
 
 ### Memory 
 
-![Memory_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_memory.jpg)
+![Memory_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_memory.jpg)
 
 ### USB High-Speed
 
-![USB_HighSpeed_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_usb_hs.jpg)
+![USB_HighSpeed_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_usb_hs.jpg)
 
 ### Analog Frontend
 
-![Analog_Frontend_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_analog.jpg)
+![Analog_Frontend_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_analog.jpg)
 
 ### Connectivity Peripherals
 
-![Connectivity_Peripherals_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_connectivity.jpg)
+![Connectivity_Peripherals_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/sch_connectivity.jpg)
 
 ## Layout
 
 ### Front & Back Layer
-![Front&Back_LayerLayout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_layer1&2.jpg)
+![Front&Back_LayerLayout](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/layout_layer1&2.jpg)
 
 ### All Layers
-![AllLayersLayout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_all_layers.jpg)
+![AllLayersLayout](Modular_STM32H7_Audio_DSP_Engine-backups/Photos/layout_all_layers.jpg)
 
 ## Hardware Specifications
 
