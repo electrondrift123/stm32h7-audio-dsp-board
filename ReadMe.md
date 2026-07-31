@@ -7,7 +7,7 @@
 
 ## About
 
-This project is a high-performance, 6-layer mixed-signal DSP development platform designed for real-time audio applications such as guitar effects pedals, synthesizers, and audio processing units. It combines a powerful STM32H723 MCU with a high-fidelity Cirrus Logic CS4270 codec, offering professional-grade audio quality with extensive connectivity options.
+This project is a 6-layer mixed-signal DSP development platform designed for real-time audio applications such as guitar effects pedals, synthesizers, and audio processing units. It combines a powerful STM32H723 MCU with a high-fidelity Cirrus Logic CS4270 codec, offering professional-grade audio quality with extensive connectivity options.
 
 ## Key Features
 
@@ -24,10 +24,10 @@ This project is a high-performance, 6-layer mixed-signal DSP development platfor
 ## 3d Render 
 
 ### Top View
-![3d top view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_top.jpg)
+![3d_top_view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_top.jpg)
 
 ### Bottom View
-![3d bottom view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_back.jpg)
+![3d_bottom_view](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\3d_back.jpg)
 
 
 ## Schematics
@@ -35,7 +35,7 @@ This project is a high-performance, 6-layer mixed-signal DSP development platfor
 
 Voltage Rails: 1.8V, 3.3V, 5V
 
-![Power Distribution Schematic](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_power.jpg)
+![Power_Distribution_Schematic](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_power.jpg)
 
 ### MCU: STM32H7
 
@@ -43,31 +43,31 @@ Voltage Rails: 1.8V, 3.3V, 5V
 
 ### Audio Codec
 
-![Audio Codec Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_audio_codec.jpg)
+![Audio_Codec_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_audio_codec.jpg)
 
 ### Memory 
 
-![Memory Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_memory.jpg)
+![Memory_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_memory.jpg)
 
 ### USB High-Speed
 
-![USB HighSpeed Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_usb_hs.jpg)
+![USB_HighSpeed_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_usb_hs.jpg)
 
 ### Analog Frontend
 
-![Analog Frontend Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_analog.jpg)
+![Analog_Frontend_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_analog.jpg)
 
 ### Connectivity Peripherals
 
-![Connectivity Peripherals Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_connectivity.jpg)
+![Connectivity_Peripherals_Schematics](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\sch_connectivity.jpg)
 
 ## Layout
 
 ### Front & Back Layer
-![Front and Back Layer Layout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_layer1&2.jpg)
+![Front&Back_LayerLayout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_layer1&2.jpg)
 
 ### All Layers
-![All layers layout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_all_layers.jpg)
+![AllLayersLayout](Modular_STM32H7_Audio_DSP_Engine-backups\Photos\layout_all_layers.jpg)
 
 ## Hardware Specifications
 
