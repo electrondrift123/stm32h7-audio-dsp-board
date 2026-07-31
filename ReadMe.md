@@ -16,8 +16,6 @@ This project is a high-performance, 6-layer mixed-signal DSP development platfor
 - **PCB**: 6-layer stack-up with controlled impedance
 - **Connectivity**:
   - USB-C with High-Speed PHY (480 Mbps)
-  - 3.5mm stereo audio input (line/instrument)
-  - 3.5mm stereo audio output (line/headphone)
   - UART, SPI, I2C breakouts
   - GPIO headers for expansion
 - **Power**: USB-C power (5V) or external 5-12V DC input
